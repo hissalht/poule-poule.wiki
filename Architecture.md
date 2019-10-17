@@ -1,6 +1,4 @@
-# Entities
-
-## Lobbies
+# Lobbies
 
 A lobby is a group of players.
 
@@ -10,3 +8,19 @@ A lobby is a group of players.
 - Once the game has started, it is no longer possible to join the lobby.
 - If the lobby leader leaves, the new lobby leader is the player who joined first. If the last player leaves, the lobby is closed.
 - When the game ends, the lobby is closed.
+
+# Socket.io events
+
+## Server > Client
+
+Event | Payload | Description
+----- | ------- | -----------
+`pp:card` | `{string}` Card type. | Sent at a regular interval for each card revealed.
+`pp:winner` | `{string}` Player id. | Sent when a player won the round.
+`pp:loser` | `{string` Player id. | Sent when a player "lost" the round, i.e. when they "hit" but there are less than 5 eggs in the stack
+
+## Client > Server
+
+Event | Payload | Description
+----- | ------- | -----------
+`pp:hit` | `NA` | Sent by a player who thinks there are 5 eggs in the stack
