@@ -17,7 +17,7 @@ Event | Payload | Description
 ----- | ------- | -----------
 `pp:card` | `{string}` Card type. | Sent at a regular interval for each card revealed.
 `pp:winner` | `{string}` Player id. | Sent when a player won the round.
-`pp:loser` | `{string` Player id. | Sent when a player "lost" the round, i.e. when they "hit" but there are less than 5 eggs in the stack
+`pp:loser` | `{string}` Player id. | Sent when a player "lost" the round, i.e. when they "hit" but there are less than 5 eggs in the stack
 
 ## Client > Server
 
